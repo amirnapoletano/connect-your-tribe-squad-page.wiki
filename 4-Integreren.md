@@ -1,1 +1,1 @@
-ec
+Het integratie van de website heb ik via cyclic gedaan.
