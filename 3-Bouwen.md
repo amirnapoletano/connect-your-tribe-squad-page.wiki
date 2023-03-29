@@ -1,10 +1,14 @@
-Bij het bouwfase ben ik begonnen met het maken van een nette mappenstructuur. 
+Ik heb dan in de terminal het commando npm install gevoerd. ik gebruik NPM om een express inclusief alle afhankelijkheden te installeren.
+ IK heb dan de files van mijn visitekaartje opdracht naar deze leertaak geklopieerd, om met Node en JSON aan de slag te kunnen. (index.js, /views en /public
 
-Ik heb de folders goed ingedeeld, bvb de public folder met daarin de assets folder genest waarin de style.css zich bevindt. 
+Ik heb de folders goed ingedeeld, bvb de public folder met daarin de assets folder genest waarin de style.css zich bevindt, zoals het in de voorbeeld staat. 
 
-<img width="2056" alt="image" src="https://user-images.githubusercontent.com/81859699/228539895-eeb1d8c1-538f-4a7d-9c28-988110e1e4f0.png">
+![image](https://user-images.githubusercontent.com/81859699/228540448-fced1614-dbc5-4aca-9cbf-77f9606f32ed.png)
 
+Ik ben begonnen met het maken van de file head.ejs in de views map:
 
+<img width="2056" alt="image" src="https://user-images.githubusercontent.com/81859699/228546752-cd56d4f6-d131-4e4e-89ab-79cebcf74081.png">
+Ik had  geen footer nodig, daarom heb ik geen code in de file foot.,ejs geschreven:
 
-Ik ben op basis van mijn ontwerp ten eerst mobile-first begonnen,ik vond dat voordelig.
+<img width="2056" alt="image" src="https://user-images.githubusercontent.com/81859699/228547983-9629c436-dac0-4a87-bf1f-1acba40538ff.png">
 
