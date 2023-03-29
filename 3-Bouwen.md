@@ -8,7 +8,8 @@ Ik heb de folders goed ingedeeld, bvb de public folder met daarin de assets fold
 Ik ben begonnen met het maken van de file head.ejs in de views map:
 
 <img width="2056" alt="image" src="https://user-images.githubusercontent.com/81859699/228546752-cd56d4f6-d131-4e4e-89ab-79cebcf74081.png">
-Ik had  geen footer nodig, daarom heb ik geen code in de file foot.,ejs geschreven:
+De file foot.ejs is leeg omdat ik geen footer heb:
 
 <img width="2056" alt="image" src="https://user-images.githubusercontent.com/81859699/228547983-9629c436-dac0-4a87-bf1f-1acba40538ff.png">
+
 
