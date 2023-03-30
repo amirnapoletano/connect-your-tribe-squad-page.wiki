@@ -6,10 +6,18 @@ Ik heb de folders goed ingedeeld, bvb de public folder met daarin de assets fold
 ![image](https://user-images.githubusercontent.com/81859699/228540448-fced1614-dbc5-4aca-9cbf-77f9606f32ed.png)
 
 Ik ben begonnen met het maken van de file head.ejs in de views map:
+link naar code uit mijn repository:
 
 <img width="2056" alt="image" src="https://user-images.githubusercontent.com/81859699/228546752-cd56d4f6-d131-4e4e-89ab-79cebcf74081.png">
 De file foot.ejs is leeg omdat ik geen footer heb:
 
 <img width="2056" alt="image" src="https://user-images.githubusercontent.com/81859699/228547983-9629c436-dac0-4a87-bf1f-1acba40538ff.png">
+
+In de Index.js heb ik express geimporteerd:
+https://github.com/amirdev98/connect-your-tribe-squad-page/blob/main/index.js#L2
+
+Dan heb ik een Nieuwe express app gemaakt:
+
+
 
 
