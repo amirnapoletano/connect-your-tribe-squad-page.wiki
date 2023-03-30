@@ -1,1 +1,1 @@
-c
+Testen heb ik met m,ijn groep genoten gedaan, ze hebben issues op mijn repository geschreven, ik kon ze niet allemaal gaan verwerken
