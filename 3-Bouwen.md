@@ -17,6 +17,7 @@ In de Index.js heb ik express geimporteerd:
 https://github.com/amirdev98/connect-your-tribe-squad-page/blob/main/index.js#L2
 
 Dan heb ik een Nieuwe express app gemaakt:
+https://github.com/amirdev98/connect-your-tribe-squad-page/blob/main/index.js#LL2-L59
 
 
 
